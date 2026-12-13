@@ -6,6 +6,20 @@ Visor independiente basado en los capítulos y el seguimiento de progreso de GTA
 
 ![Isla del Puerto con seis marcadores](preview.png)
 
+## Historia del proyecto
+
+La [web de GTA6Spain](https://gta6spain.es/) y este visor independiente tienen historiales de desarrollo separados. Estas fechas proceden del historial privado de Git de la web.
+
+| Fecha       | Hito de la web                                                   |
+| ----------- | ---------------------------------------------------------------- |
+| 22 nov 2026 | Primera versión registrada del mapa de edificios                 |
+| 24 nov 2026 | Selección de capítulo, filtros y diseño para móviles             |
+| 25 nov 2026 | Ubicaciones de vehículos en el mapa                              |
+| 2 dic 2026  | Pestaña de vehículos y listas ordenables                         |
+| 3 dic 2026  | Progreso en el navegador y filtro para ocultar lugares visitados |
+
+El 13 de diciembre de 2026 [publicamos el visor independiente](https://github.com/DEvalen200/gta6spain-map/commit/1d3ec88) bajo licencia MIT. Esta edición implementa esas funciones con datos ficticios. El historial de este repositorio comienza en esa fecha.
+
 ## Probar el visor
 
 Usa Node.js 22.13 o superior de la rama 22, o Node.js 24 en adelante.
