@@ -1,0 +1,78 @@
+[
+  {
+    "id": "market",
+    "name": "Mercado",
+    "kind": "building",
+    "x": 0.39,
+    "y": 0.33,
+    "chapters": [1, 2],
+    "tier": "S",
+    "number": 1,
+    "cash": 120,
+    "items": ["Postal del puerto"],
+    "description": "En el patio, junto al puesto de flores."
+  },
+  {
+    "id": "station",
+    "name": "Estación",
+    "kind": "building",
+    "x": 0.63,
+    "y": 0.37,
+    "chapters": [2, 3],
+    "tier": "A",
+    "number": 2,
+    "cash": 155,
+    "items": ["Billete antiguo"],
+    "description": "En la taquilla del andén norte."
+  },
+  {
+    "id": "lighthouse",
+    "name": "Casa del farero",
+    "kind": "building",
+    "x": 0.3,
+    "y": 0.53,
+    "chapters": [3, 4],
+    "tier": "B",
+    "number": 3,
+    "cash": 190,
+    "items": ["Cromo del faro"],
+    "description": "Sobre la mesa de la entrada."
+  },
+  {
+    "id": "lookout",
+    "name": "Mirador",
+    "kind": "building",
+    "x": 0.6,
+    "y": 0.55,
+    "chapters": [4, 5],
+    "tier": "C",
+    "number": 4,
+    "cash": 225,
+    "items": ["Prismáticos"],
+    "description": "Al final del sendero de la costa."
+  },
+  {
+    "id": "garage",
+    "name": "Taller",
+    "kind": "building",
+    "x": 0.48,
+    "y": 0.78,
+    "chapters": [5, 1],
+    "tier": "A",
+    "number": 5,
+    "cash": 260,
+    "items": ["Caja de herramientas"],
+    "description": "En la oficina del fondo."
+  },
+  {
+    "id": "van",
+    "name": "Furgoneta",
+    "kind": "vehicle",
+    "x": 0.49,
+    "y": 0.45,
+    "chapters": [1, 2],
+    "cash": 0,
+    "items": ["Mapa de carreteras"],
+    "description": "Aparcada junto al puente central."
+  }
+]

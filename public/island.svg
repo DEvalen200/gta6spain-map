@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 880">
+<defs>
+<pattern id="blocks" width="56" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)">
+<rect width="56" height="48" fill="#9bbba4"/><rect x="3" y="3" width="50" height="42" rx="5" fill="#607f77"/>
+<path stroke="#73988d" stroke-width="13" d="M12 16h31M12 32h19"/>
+</pattern>
+<path id="coast" d="M258 87Q326 34 398 96L445 182 542 212 559 315 508 395 575 516 476 598 404 749 291 780 241 680 253 591 107 494 142 347 198 322 167 215Z"/>
+</defs>
+<use href="#coast" fill="url(#blocks)" stroke="#297184" stroke-width="40"/>
+<use href="#coast" fill="url(#blocks)" stroke="#e1d6ac" stroke-width="8"/>
+<path fill="#407e68" d="M261 105L354 83 399 126 367 217 217 245Z M266 583L382 548 449 609 401 698 342 652Z"/>
+<path fill="none" stroke="#16485b" stroke-width="29" d="M106 334 Q290 448 378 409T561 417"/>
+<g fill="none" stroke="#eed9a3" stroke-width="9" stroke-linejoin="round"><path d="M264 286L441 323 415 484 330 689 199 463Z"/><path d="M180 217L264 286 333 394 415 484 554 514M333 394L199 463M415 484L199 463M441 323L514 240"/></g>
+</svg>

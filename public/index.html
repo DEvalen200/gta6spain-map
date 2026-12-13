@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GTA6Spain · Isla del Puerto</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/leaflet.css" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/leaflet.js"></script>
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <main id="map" aria-label="Mapa interactivo"></main>
+    <aside aria-label="Explorar la isla">
+      <header>
+        <small>GTA6SPAIN <span>MAPA DE EJEMPLO</span></small>
+        <h1>Isla del Puerto</h1>
+        <div class="progress">
+          <progress aria-label="Progreso" id="progress"></progress
+          ><output id="count"></output>
+        </div>
+      </header>
+      <section id="chapters">
+        <h2>¿En qué capítulo estás?</h2>
+        <div id="options"></div>
+      </section>
+      <section id="explorer" hidden>
+        <button id="back">‹ Capítulos</button>
+        <h2 id="heading"></h2>
+        <nav aria-label="Categoría">
+          <button data-view="building">Edificios</button
+          ><button data-view="vehicle">Vehículos</button
+          ><button data-view="filters">Filtros</button>
+        </nav>
+        <div id="filters" hidden>
+          <fieldset><legend>Mostrar en el mapa</legend></fieldset>
+          <label
+            ><input id="hide" type="checkbox" />Ocultar lugares visitados</label
+          >
+        </div>
+        <div id="list">
+          <label
+            >Ordenar por
+            <select id="sort">
+              <option value="number">Número</option>
+              <option value="name">Nombre</option>
+              <option value="cash">Dinero</option>
+            </select></label
+          >
+          <div id="results"></div>
+        </div>
+      </section>
+      <section id="detail" hidden>
+        <button id="close">‹ Volver</button>
+        <h2 id="name"></h2>
+        <p id="description"></p>
+        <ul id="items"></ul>
+        <button id="visit"></button>
+      </section>
+      <p id="status" role="status">Cargando lugares…</p>
+    </aside>
+  </body>
+</html>
